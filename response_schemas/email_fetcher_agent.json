@@ -1,0 +1,37 @@
+{
+  "agent_name": "Email Fetcher Agent",
+  "agent_id": "69a03bf9f8abd4bd5d76b65d",
+  "description": "Connects to Gmail, fetches emails based on user queries or default parameters, and returns structured email data (sender, subject, date, snippet) for display",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "emails": [
+      {
+        "id": "string",
+        "sender": "string",
+        "subject": "string",
+        "date": "string",
+        "snippet": "string",
+        "body": "string"
+      }
+    ],
+    "total_count": "number",
+    "query_used": "string"
+  },
+  "example_response": {
+    "emails": [
+      {
+        "id": "Email message ID",
+        "sender": "Sender name and email",
+        "subject": "Email subject line",
+        "date": "Date/time email was sent",
+        "snippet": "Brief preview of email body",
+        "body": "Full email body content"
+      }
+    ],
+    "total_count": 0,
+    "query_used": "The search query that was used"
+  },
+  "schema_file": "response_schemas/email_fetcher_agent.json"
+}

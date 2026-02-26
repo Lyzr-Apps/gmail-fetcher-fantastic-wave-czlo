@@ -1,0 +1,28 @@
+{
+  "agents": {
+    "email_fetcher_agent": {
+      "agent_id": "69a03bf9f8abd4bd5d76b65d",
+      "name": "Email Fetcher Agent",
+      "node_id": "email_fetcher_agent",
+      "status": "created",
+      "agent_type": "json",
+      "provider_id": "openai",
+      "model": "gpt-4.1",
+      "temperature": 0.2,
+      "top_p": 1,
+      "tool_configs": [
+        {
+          "tool_name": "gmail",
+          "tool_source": "composio",
+          "action_names": ["GMAIL_FETCH_EMAILS"],
+          "persist_auth": true
+        }
+      ],
+      "image_output_config": null,
+      "voice_config": null,
+      "file_output": false
+    }
+  },
+  "knowledge_bases": {},
+  "schedules": {}
+}
